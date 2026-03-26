@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>This is my personal space where I showcase my work and skills.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a web developer passionate about building clean and functional websites.</p>
+
+        <!-- LIST -->
+        <h3>My Skills</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <!-- AUDIO -->
+        <h3>My Favorite Coding Music</h3>
+        <audio controls>
+            <source src="audio/music.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+        <h2>My Work</h2>
+        <p>Here are some of my projects:</p>
+
+        <!-- LOCAL LINKS -->
+        <ul>
+            <li><a href="project1.html">Project 1</a></li>
+            <li><a href="project2.html">Project 2</a></li>
+        </ul>
+
+        <!-- VIDEO -->
+        <h3>Project Demo</h3>
+          <iframe 
+        width="400" 
+        height="250" 
+        src="https://www.youtube.com/embed/abc123XYZ"
+        allowfullscreen>
+    </iframe>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+        <h2>Resume</h2>
+
+        <!-- TABLE -->
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Experience</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2024</td>
+                    <td>Frontend Developer Intern</td>
+                </tr>
+                <tr>
+                    <td>2025</td>
+                    <td>Junior Web Developer</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <!-- FORM -->
+        <form>
+            <label>Name:</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Message:</label><br>
+            <textarea name="message" rows="5" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Send">
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
